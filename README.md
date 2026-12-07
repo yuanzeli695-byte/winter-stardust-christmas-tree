@@ -8,7 +8,7 @@
 
 「冰镜星海」是这一版演示的主场景。星尘树、极光和烟花倒映在冰面上，视频还展示了联动配色、留声机、两只游戏截图礼盒和雪原动物互动。
 
-[下载 1080p 演示视频](showcase/winter-stardust-ice-lake.mp4) · [查看 59 张截图与视频时间索引](showcase/README.md)
+[下载 1080p 演示视频](showcase/winter-stardust-ice-lake.mp4) · [查看 20 张精选截图与视频时间索引](showcase/README.md)
 
 ![冰镜星海全景与冰面倒影](showcase/screenshots/59.webp)
 
@@ -16,7 +16,7 @@
 | --- | --- |
 | [![星尘树点亮与冲天光柱](showcase/screenshots/11.webp)](showcase/screenshots/11.webp) | [![珠光气球升过冰湖](showcase/screenshots/13.webp)](showcase/screenshots/13.webp) |
 | **礼盒开启动画** | **驯鹿互动** |
-| [![冰湖礼盒开启动画](showcase/screenshots/40.webp)](showcase/screenshots/40.webp) | [![冰湖驯鹿点头与发光鹿角](showcase/screenshots/46.webp)](showcase/screenshots/46.webp) |
+| [![礼盒冰晶相框展开](showcase/screenshots/41.webp)](showcase/screenshots/41.webp) | [![冰湖驯鹿点头与发光鹿角](showcase/screenshots/46.webp)](showcase/screenshots/46.webp) |
 
 ## 获取文件
 
