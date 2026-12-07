@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#020612">
+  <title>冰蓝星尘 · Merry Christmas</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./src/dock.css">
+  <link rel="stylesheet" href="./src/show-hints.css">
+  <link rel="preload" href="./assets/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./src/intro.css">
+  <style>
+    #stage[data-performance='intro'] #interface { visibility: hidden; opacity: 0; }
+    .intro-return-veil { position: absolute; inset: 0; z-index: 120; background: #060613; opacity: 0; }
+    .intro-return-reveal { transition: opacity 380ms ease; pointer-events: none; }
+  </style>
+  <link rel="stylesheet" href="./src/memory-frame.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.min.js",
+        "three/addons/": "./vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="stage" data-performance="intro" aria-label="星光冬日序幕与冰蓝星尘圣诞树演出">
+    <canvas id="scene" aria-label="3D 星尘圣诞树"></canvas>
+    <div id="interface"></div>
+    <div id="error" role="alert" hidden></div>
+  </main>
+  <script type="module">
+    import('./main.js').catch(error => {
+      const notice = document.querySelector('#error');
+      notice.textContent = `演出无法启动。${error.message}`;
+      notice.hidden = false;
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+.runtime/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.env
+.env.*
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+
+# Personal media stays local, including album art and compatibility copies.
+/assets/photos/*
+!/assets/photos/.gitkeep
+/assets/music/*
+!/assets/music/.gitkeep
