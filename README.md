@@ -2,7 +2,21 @@
 
 一场用 Three.js 绘制的 3D 圣诞冬夜演出。点开银河封面，花瓣爱心、玻璃祝福卡和手写信笺会带你走到星核落地。接着是 24 层星尘树、体积极光、垂柳烟花与珠光气球。雪地里还有玫瑰金留声机、八个可拆封的冬景礼盒和可点击互动的小动物。
 
-[获取文件](#获取文件) · [运行演出](#运行演出) · [玩法与快捷键](#玩法与快捷键) · [换照片和音乐](#换照片和音乐) · [常见问题](#常见问题)
+[效果展示](#效果展示) · [获取文件](#获取文件) · [运行演出](#运行演出) · [玩法与快捷键](#玩法与快捷键) · [换照片和音乐](#换照片和音乐) · [常见问题](#常见问题)
+
+## 效果展示
+
+「冰镜星海」是这一版演示的主场景。星尘树、极光和烟花倒映在冰面上，视频还展示了联动配色、留声机、两只游戏截图礼盒和雪原动物互动。
+
+[下载 1080p 演示视频](showcase/winter-stardust-ice-lake.mp4) · [查看 59 张截图与视频时间索引](showcase/README.md)
+
+![冰镜星海全景与冰面倒影](showcase/screenshots/59.webp)
+
+| 星尘树点亮 | 珠光气球升空 |
+| --- | --- |
+| [![星尘树点亮与冲天光柱](showcase/screenshots/11.webp)](showcase/screenshots/11.webp) | [![珠光气球升过冰湖](showcase/screenshots/13.webp)](showcase/screenshots/13.webp) |
+| **礼盒开启动画** | **驯鹿互动** |
+| [![冰湖礼盒开启动画](showcase/screenshots/40.webp)](showcase/screenshots/40.webp) | [![冰湖驯鹿点头与发光鹿角](showcase/screenshots/46.webp)](showcase/screenshots/46.webp) |
 
 ## 获取文件
 
